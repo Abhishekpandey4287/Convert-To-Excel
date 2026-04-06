@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <!-- Covers Environment.getExternalStoragePublicDirectory(DIRECTORY_DOWNLOADS) -->
+    <external-path
+        name="downloads"
+        path="Download/" />
+
+    <!-- Fallback: covers the full external storage root -->
+    <external-path
+        name="external_storage"
+        path="." />
+</paths>

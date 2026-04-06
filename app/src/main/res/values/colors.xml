@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Light theme (default) -->
+    <color name="primary">#6750A4</color>
+    <color name="primary_container">#EADDFF</color>
+    <color name="on_primary">#FFFFFF</color>
+    <color name="secondary">#625B71</color>
+    <color name="secondary_container">#E8DEF8</color>
+    <color name="on_secondary">#FFFFFF</color>
+    <color name="surface">#FFFBFE</color>
+    <color name="surface_variant">#E7E0EC</color>
+    <color name="background">#FFFBFE</color>
+    <color name="on_surface">#1C1B1F</color>
+    <color name="on_surface_variant">#49454F</color>
+    <color name="outline">#79747E</color>
+    <color name="success">#2E7D32</color>
+    <color name="error">#BA1A1A</color>
+    <color name="accent">#6750A4</color>
+    <color name="surface_light">#E8DEF8</color>
+    <color name="text_secondary">#49454F</color>
+    <color name="card_bg">#FFFFFF</color>
+    <color name="divider">#E7E0EC</color>
+    <color name="white">#FFFFFF</color>
+</resources>
